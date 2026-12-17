@@ -31,9 +31,7 @@ header{border-bottom:1px solid var(--line);background:rgba(251,250,248,.95)}
 .hero{padding:62px 0 36px}
 .kicker{font-size:10px;letter-spacing:.19em;font-weight:800;color:var(--accent);margin-bottom:14px}
 h1{font-size:clamp(42px,7vw,76px);line-height:.94;letter-spacing:-.075em;margin:0 0 18px;font-weight:900}
-.hero-row{display:flex;align-items:flex-end;justify-content:space-between;gap:30px}
 .hero-copy{max-width:630px;color:#62666d;font-size:13px;line-height:1.8;margin:0}
-.hero-note{white-space:nowrap;font-size:10px;letter-spacing:.12em;color:#898c91}
 .latest{margin:10px 0 58px}
 .section-label{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--ink);padding-bottom:12px;margin-bottom:20px}
 .section-label h2{font-size:17px;letter-spacing:-.035em;margin:0}
@@ -77,7 +75,7 @@ h1{font-size:clamp(42px,7vw,76px);line-height:.94;letter-spacing:-.075em;margin:
 .empty{display:none;padding:38px 0;color:var(--muted);font-size:12px}
 footer{border-top:1px solid var(--line);padding:24px 0 35px;color:#92969d;font-size:9px;letter-spacing:.08em}
 @media(max-width:800px){.book-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.latest-card{gap:22px}.latest-cover{max-width:230px}}
-@media(max-width:600px){.wrap{width:calc(100% - 32px)}.header-inner{height:64px}.header-tag{display:none}.brand img{height:36px}.hero{padding:44px 0 28px}.hero-row{display:block}.hero-note{display:block;margin-top:15px}.latest-card{grid-template-columns:1fr;padding:22px;gap:22px}.latest-cover{max-width:190px}.latest-info h3{font-size:21px}.book-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:23px 15px}.tools{align-items:stretch;flex-direction:column}.search{width:100%}}
+@media(max-width:600px){.wrap{width:calc(100% - 32px)}.header-inner{height:64px}.header-tag{display:none}.brand img{height:36px}.hero{padding:44px 0 28px}.latest-card{grid-template-columns:1fr;padding:22px;gap:22px}.latest-cover{max-width:190px}.latest-info h3{font-size:21px}.book-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:23px 15px}.tools{align-items:stretch;flex-direction:column}.search{width:100%}}
 
 
 
@@ -181,12 +179,11 @@ h1,.cover-title{font-family:"Barlow Condensed",Arial,sans-serif;font-weight:600;
     <h1>INDUSTRY<br>NEWSLETTER.</h1>
     <div class="hero-row">
       <p class="hero-copy">웹툰을 중심으로 IP와 콘텐츠 산업의 주요 흐름을 기록합니다.<br>발행된 뉴스레터를 날짜별 서재에서 다시 확인할 수 있습니다.</p>
-      <div class="hero-note">A DAILY RECORD OF THE INDUSTRY</div>
     </div>
   </section>
 
   <section class="latest">
-    <div class="section-label"><h2>LATEST EDITION</h2><span>THE NEWEST ISSUE</span></div>
+    <div class="section-label"><h2>LATEST EDITION</h2></div>
     <div id="latestCard"></div>
   </section>
 
