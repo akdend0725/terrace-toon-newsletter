@@ -163,6 +163,17 @@ html, body, button, input, textarea, select {
 /* Title font: Barlow Condensed SemiBold (SIL OFL 1.1, assets/fonts/OFL.txt) — hero h1, cover titles */
 @font-face{font-family:"Barlow Condensed";src:url("assets/fonts/BarlowCondensed-SemiBold.ttf") format("truetype");font-weight:600;font-style:normal;font-display:swap}
 h1,.cover-title{font-family:"Barlow Condensed",Arial,sans-serif;font-weight:600;font-style:normal}
+
+
+/* Desktop frame (1200px+): cool-gray sides, existing paper center column, 1px side rules — matches issue pages */
+@media screen and (min-width:1200px){
+body{background:#eff2f5}
+body::before{content:"";position:fixed;top:0;bottom:0;left:0;right:0;z-index:-1;width:min(1228px,calc(100% - 24px));margin:0 auto;background:var(--paper);border-left:1px solid #e0e3e7;border-right:1px solid #e0e3e7;pointer-events:none}
+header{background:transparent;border-bottom-color:transparent;position:relative}
+header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;width:min(1228px,calc(100% - 24px));height:1px;margin:0 auto;background:var(--line)}
+footer{border-top-color:transparent;position:relative}
+footer::before{content:"";position:absolute;left:0;right:0;top:-1px;width:min(1228px,calc(100% - 24px));height:1px;margin:0 auto;background:var(--line)}
+}
 </style>
 </head>
 <body>
